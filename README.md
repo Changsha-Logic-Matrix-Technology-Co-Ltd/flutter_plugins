@@ -6,10 +6,11 @@
 |---|---|---|
 | [facebook_app_events](packages/facebook_app_events) | 0.31.0（Apache-2.0） | 去掉 Android 端，Android 包不再引入 Meta SDK |
 | [sign_in_with_apple](packages/sign_in_with_apple) | 8.2.0（MIT） | 去掉 Android 端，Android 包不再引入网页登录模块 |
+| [alice_lightweight](packages/alice_lightweight) | 组织内 alice_lightweight v3.11.0（基于 pub.dev 3.10.0，Apache-2.0） | 原样迁入，依赖升级见 FORK.md；原仓库保留 |
 
 ## 引用方式
 
-按包打标签 `<包名>-v<上游版本>+fork.<n>`，App 锁定标签：
+按包打标签 `<包名>-v<pubspec 版本>+fork.<n>`，App 锁定标签：
 
 ```yaml
 dependencies:
